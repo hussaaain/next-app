@@ -1,0 +1,216 @@
+/* ================= RESET ================= */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* ================= GLOBAL FIX ================= */
+
+html, body {
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #f8fafa;
+  color: #212121;
+}
+
+/* ================= LINKS ================= */
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* ================= IMAGES ================= */
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+/* ================= BUTTON ================= */
+
+button {
+  cursor: pointer;
+  border: none;
+  outline: none;
+  font-family: inherit;
+  transition: all 0.3s ease;
+}
+
+button:hover {
+  transform: scale(1.05);
+  opacity: 0.9;
+}
+
+/* ================= CONTAINER ================= */
+
+.container {
+  width: 100%;
+  padding: 0 15px;
+}
+
+/* ================= SECTION ================= */
+
+.section {
+  padding: 60px 50px;
+}
+
+/* ================= NAVBAR ================= */
+
+.navbar {
+  background-color: #0b6864;
+  padding: 10px 40px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+}
+
+.logo {
+  color: white;
+  font-size: 20px;
+}
+
+/* ================= SEARCH ================= */
+
+.searchForm {
+  display: flex;
+  align-items: center;
+  background-color: white;
+  border-radius: 50px;
+  overflow: hidden;
+  width: 100%;
+  max-width: 500px;
+  margin: 10px 20px;
+}
+
+.searchInput {
+  flex: 1;
+  padding: 10px;
+  border: none;
+  outline: none;
+}
+
+.searchBtn {
+  background-color: #ffe500;
+  padding: 8px 12px;
+}
+
+.searchBtn:hover {
+  background-color: #ffd000;
+}
+
+/* ================= NAV LINKS ================= */
+
+.navLinks {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+}
+
+/* ================= BANNER ================= */
+
+.banner {
+  width: 100%;
+}
+
+/* ================= PRODUCT GRID ================= */
+
+.productGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+/* ================= PRODUCT CARD ================= */
+
+.productCard {
+  border: 1px solid #f3eeee;
+  padding: 15px;
+  border-radius: 6px;
+  transition: all 0.3s ease;
+  cursor: pointer;
+  background: rgb(233, 235, 234);
+}
+
+.productCard:hover {
+  box-shadow: 0 10px 25px rgba(32, 1, 1, 0.15);
+  transform: translateY(-8px);
+}
+
+.productCard img {
+  width: 100%;
+  height: 180px;
+  object-fit: contain;
+  transition: transform 0.3s ease;
+}
+
+.productCard:hover img {
+  transform: scale(1.07);
+}
+
+/* ================= ANIMATION ================= */
+
+.fade-slide {
+  animation: fadeSlide 1s ease-in-out;
+}
+
+@keyframes fadeSlide {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ================= MOBILE RESPONSIVE ================= */
+
+@media (max-width: 768px) {
+
+  .navbar {
+    padding: 10px 15px;
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .logo {
+    text-align: center;
+    margin-bottom: 8px;
+  }
+
+  .navLinks {
+    width: 100%;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 8px;
+  }
+
+  .searchForm {
+    order: 3;
+    margin: 10px 0;
+    max-width: 100%;
+  }
+
+  .section {
+    padding: 40px 20px;
+  }
+
+  .productGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .productCard img {
+    height: 150px;
+  }
+
+}
